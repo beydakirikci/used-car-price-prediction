@@ -1,0 +1,20 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Personal submission, video, presentation & course reference files
+*.mp4
+*.zip
+*.pdf
+*.docx
+Beyda-*.ipynb
+02_end_to_end_machine_learning_project.ipynb
